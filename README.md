@@ -76,6 +76,12 @@ The frontend talks to the backend on `http://localhost:3001` by default. Configu
 
 ---
 
+## Live demo
+
+**[riccardi4le.github.io/Shroms](https://riccardi4le.github.io/Shroms/)** — UI mockup, no backend required.
+
+---
+
 ## Project status
 
 This is an in-progress portfolio project. The tag system, UI mockup, landing page, and protocol design are complete. Implementation is underway.
@@ -84,7 +90,8 @@ This is an in-progress portfolio project. The tag system, UI mockup, landing pag
 - [x] UI mockup
 - [x] Public landing page + copy deck
 - [x] Repo scaffold
-- [x] UI components from mockup *(you are here)*
+- [x] UI components from mockup
+- [x] GitHub Pages deploy
 - [ ] Pairing flow (QR + 6-digit code)
 - [ ] Room negotiation protocol
 - [ ] libsodium E2E layer
