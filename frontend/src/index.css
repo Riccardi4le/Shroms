@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+
+  body {
+    background: #08080f;
+    min-height: 100dvh;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter',
+      sans-serif;
+    color: #e5e7eb;
+  }
+
+  button, .no-select {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  input, textarea {
+    font-family: inherit;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-bg-card rounded-2xl border border-white/5 shadow-xl shadow-black/40;
+  }
+
+  .btn-primary {
+    @apply bg-brand-violet text-white font-medium rounded-xl px-5 py-3
+           hover:bg-brand-violet/90 active:scale-[0.98] transition;
+  }
+
+  .btn-ghost {
+    @apply bg-white/5 text-ink border border-white/10 rounded-xl px-5 py-3
+           hover:bg-white/10 active:scale-[0.98] transition;
+  }
+}
+
+/* Pixel art rendering for mushroom avatars */
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
+
+/* Mushroom bounce */
+.mushroom-bounce {
+  animation: mushroom-bounce 2.4s ease-in-out infinite;
+}
+@keyframes mushroom-bounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+
+/* Connection symbol pulse (used in ConfirmedScreen) */
+.pulse-connect {
+  animation: pulse-connect 1.8s ease-in-out infinite;
+}
+@keyframes pulse-connect {
+  0%, 100% { transform: scale(1);    opacity: 1;    }
+  50%      { transform: scale(1.12); opacity: 0.85; }
+}
+
+/* Ping pulse for notification emoji on HomeScreen */
+.ping-pulse {
+  animation: ping-pulse 1.5s ease-in-out infinite;
+  display: inline-block;
+}
+@keyframes ping-pulse {
+  0%, 100% { transform: scale(1);   opacity: 1;   }
+  50%      { transform: scale(1.2); opacity: 0.6; }
+}
+
+/* Hide scrollbars on horizontal tag category strip */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Thin scrollbar for phone content */
+.phone-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #2a2a4a transparent;
+}
+.phone-scroll::-webkit-scrollbar { width: 4px; }
+.phone-scroll::-webkit-scrollbar-thumb {
+  background: #2a2a4a;
+  border-radius: 2px;
+}
